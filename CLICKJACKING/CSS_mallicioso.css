@@ -1,0 +1,21 @@
+body {
+    margin: 0;
+}
+
+iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+button {
+    position: absolute;
+    top: 345px;
+    left: 50px;
+    border: none;
+    color: white
+
+}
